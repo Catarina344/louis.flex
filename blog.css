@@ -1,0 +1,375 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    font-family: "Montserrat", sans-serif;
+}
+
+body{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    overflow-x: hidden;
+
+}
+
+header{
+    width: 20%;
+    height: 100vh;
+    align-items: center;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    background-color: rgb(241, 241, 241);
+    position: sticky;
+    top: 0;
+}
+
+header div h1{
+    padding-top: 45px;
+}
+
+#autor a{
+    color: black;
+    text-decoration: none;
+    font-size: 24px;
+    height: 5px;
+}
+
+#autor img{
+    height: 150px;
+    width: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.menu{
+   
+    padding: 0;
+    text-align: center;
+}
+
+
+.menu li a{
+    color: rgb(53, 53, 53);
+    font-weight: 700;
+}
+
+header li {
+    list-style-type: none;
+}
+
+.servicos{
+    width: 80%;
+    height: 100vh;
+}
+
+.my-collection-banner{
+    width: 300%;
+    height: 270px;
+    background-color: rgba(204, 183, 143, 1.00);
+    padding: 40px 60px;
+    align-items: center;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.my-collection-banner h1{
+    font-size: 45px;
+}
+
+.my-collection-title{
+    margin-top: 25px;
+    width: 20%;
+    margin-left: 10%;
+    line-height: 32px;
+}
+
+#services{
+    width: 500px;
+    margin-top: 10%;
+    font-weight: 800;
+}
+
+.my-collection-links a{
+    font-size: 16px;
+    text-decoration: rgba(127, 127, 127, 1.00);
+    padding: 5px;
+    color: black;
+    font-family: "Montserrat", sans-serif;
+}
+
+#lar{
+  color: rgb(96, 90, 48);
+}
+
+/* CONTAINER */
+.blog-container{
+    display: flex;
+    gap: 40px;
+
+    padding: 60px 80px;
+    margin-left: 500px;
+    margin-top: -30%;
+}
+/* ESQUERDA */
+.blog-left{
+    width: 65%;
+}
+/* POST */
+.post{
+    display: flex;
+    gap: 25px;
+    margin-bottom: 50px;
+}
+.post img{
+    width: 250px;
+    height: 180px;
+    object-fit: cover;
+}
+/* TEXTO */
+.post-info h3{
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+.meta{
+    font-size: 12px;
+    color: #aaa;
+    margin-bottom: 10px;
+}
+.meta span{
+    margin-right: 10px;
+}
+.post-info p{
+    font-size: 13px;
+    color: #777;
+    margin-bottom: 10px;
+}
+.post-info a{
+    font-size: 13px;
+    color: #c4ad83;
+    text-decoration: none;
+}
+/* DIREITA */
+.blog-right{
+    width: 35%;
+}
+/* BOXES */
+.box{
+    background: #eee;
+    padding: 20px;
+    margin-bottom: 25px;
+}
+.box h4{
+    font-size: 12px;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+/* INPUT */
+.box input{
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+}
+/* MINI POSTS */
+.mini-post{
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+.mini-post img{
+    width: 60px;
+    height: 60px;
+    object-fit: cover;
+}
+.mini-post p{
+    font-size: 12px;
+}
+.mini-post span{
+    font-size: 11px;
+    color: #999;
+}
+/* TAGS */
+.tags{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+}
+.tags span{
+    background: #ddd;
+    padding: 5px 10px;
+    font-size: 10px;
+}
+/* NEWSLETTER */
+.newsletter-box{
+    background: #333;
+    color: white;
+}
+.newsletter-box input{
+    margin: 10px 0;
+}
+.newsletter-box button{
+    width: 100%;
+    padding: 10px;
+    background: white;
+    border: none;
+    color: black;
+}
+/* SIDEBAR BOX PADRÃO */
+.sidebar-box{
+    background: #fff;
+    padding: 25px;
+    margin-bottom: 30px;
+}
+.sidebar-box h4{
+    font-size: 13px;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+    font-weight: 700;
+}
+/* NEWSLETTER */
+.newsletter-box{
+    background: #333;
+    color: #fff;
+    text-align: left;
+}
+.newsletter-box p{
+    font-size: 13px;
+    color: #ddd;
+    margin-bottom: 20px;
+}
+.newsletter-box input{
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #666;
+    background: transparent;
+    color: white;
+    margin-bottom: 10px;
+}
+.newsletter-box button{
+    width: 100%;
+    padding: 10px;
+    background: #c49b63;
+    border: none;
+    color: white;
+    cursor: pointer;
+}
+/* ARCHIVES */
+.archives{
+    list-style: none;
+}
+.archives li{
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 0;
+    border-bottom: 1px solid #eee;
+    font-size: 14px;
+    color: #555;
+}
+.archives span{
+    color: #999;
+}
+/* PARAGRAPH */
+.paragraph{
+    font-size: 14px;
+    color: #888;
+    line-height: 1.8;
+}
+
+
+
+
+
+
+
+
+
+.footer{
+    background: #1a1a1a;
+    color: #fff;
+    padding: 70px 10%;
+    margin-top: auto;
+    width: 80%;
+    margin-left: 20%;
+
+  }
+  
+
+  
+  
+  
+  .footer-container{
+    display: flex;
+    justify-content: space-between;
+    gap: 60px;
+    flex-wrap: wrap;
+  }
+  
+  .footer-box{
+    flex: 1;
+    min-width: 250px;
+  }
+  
+  .footer-box, h3{
+    color: white;
+    font-size: 15px;
+    letter-spacing: 3px;
+    margin-bottom: 30px;
+    font-weight: 700;
+  }
+  
+  /* Fotos */
+  
+  .photos{
+    display: grid;
+    grid-template-columns: repeat(3, 90px);
+    gap: 5px;
+  }
+  
+  .photos,img{
+    width: 90px;
+    height: 90px;
+    object-fit: cover;
+  }
+  
+  /* Archives */
+  
+  .archives{
+    list-style: none;
+  }
+  
+  .archives li{
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 0;
+    border-bottom: 1px solid #2b2b2b;
+    color: #bdbdbd;
+    font-size: 15px;
+  }
+  
+  .archives span{
+    color: white;
+  }
+  
+  /* Contact */
+  
+  .contact-item{
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    margin-bottom: 25px;
+    color: #bdbdbd;
+  }
+  
+  .contact-item i{
+    color: white;
+    margin-top: 3px;
+  }
+  
+  /* Bottom */
+  
+  .footer-bottom{
+    margin-top: 60px;
+    color: #999;
+    font-size: 14px;
+  }

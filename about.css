@@ -1,0 +1,228 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    font-family: "Montserrat", sans-serif;
+}
+
+header{
+    width: 20%;
+    height: 100vh;
+    align-items: center;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    background-color: rgb(241, 241, 241);
+    position: sticky;
+    top: 0;
+}
+
+header div h1{
+    padding-top: 45px;
+}
+
+#autor a{
+    color: black;
+    text-decoration: none;
+    font-size: 24px;
+    height: 5px;
+}
+
+#autor img{
+    height: 150px;
+    width: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.menu{
+   
+    padding: 0;
+    text-align: center;
+}
+
+
+.menu li a{
+    color: rgb(53, 53, 53);
+    font-weight: 700;
+}
+
+header li {
+    list-style-type: none;
+}
+
+.imgaut{
+    width: 50%;
+    height: 100vh;
+ }
+ 
+ 
+ 
+ body{
+     display: flex;
+     flex-direction: row;
+     flex-wrap: wrap;
+ 
+ }
+ 
+ section{ display: flex;
+     flex-wrap: wrap;
+ width: 80%;}
+ 
+ img { width: 30px;}
+ 
+ .texto1 { width: 50%;
+ padding: 4%;
+ background-color: rgb(241, 241, 241);}
+ 
+ 
+ .texto2{
+     margin-top: -50px;
+ }
+ 
+ #louie{
+     font-size: 70px;
+     font-family: "Poppins", sans-serif;
+     color: rgb(223, 223, 223);
+     padding-top: 19vh;
+ }
+ 
+ #nice{
+     font-family: "Poppins", sans-serif;
+     color: rgb(150, 150, 150);
+     position: relative;
+     bottom: 70px;
+     padding-top: 50%;
+     font-size: 24px;
+     left: 6%;
+ }
+ 
+ h3{
+     font-family: "Herr Von Muellerhoff", cursive;
+     font-size: 40px;
+     font-weight: 200;
+ }
+ 
+ h1{ 
+     font-family: "Poppins", sans-serif;
+     font-size: 40px;
+ }
+ 
+ .texto2 .amarelo {
+     color: rgb(196, 183, 122);
+     font-family: "Poppins", sans-serif;
+     font-size: 40px;
+ 
+ }
+ 
+ p{
+     color: rgb(168, 168, 168);
+     font-size: 18px;
+     font-weight: 500;
+ }
+ 
+ .follow{
+     text-align: center;
+     font-size: 15px;
+     font-family: "Poppins", sans-serif;
+     color: rgb(44, 43, 43);
+     margin-left: 20%;
+ 
+ }
+ 
+ .follow img {width: 193.8px;
+ height: 200px;
+ object-fit: cover; 
+ 
+ }
+ 
+ /* RODAPÉ */
+ 
+ .footer{
+     background: #1a1a1a;
+     color: #fff;
+     padding: 70px 10%;
+     margin-top: auto;
+     width: 80%;
+     margin-left: 20%;
+ 
+   }
+   
+ 
+   
+   
+   
+   .footer-container{
+     display: flex;
+     justify-content: space-between;
+     gap: 60px;
+     flex-wrap: wrap;
+   }
+   
+   .footer-box{
+     flex: 1;
+     min-width: 250px;
+   }
+   
+   .footer-box h3{
+     font-size: 15px;
+     letter-spacing: 3px;
+     margin-bottom: 30px;
+     font-weight: 700;
+   }
+   
+   /* Fotos */
+   
+   .photos{
+     display: grid;
+     grid-template-columns: repeat(3, 90px);
+     gap: 5px;
+   }
+   
+   .photos img{
+     width: 90px;
+     height: 90px;
+     object-fit: cover;
+   }
+   
+   /* Archives */
+   
+   .archives{
+     list-style: none;
+   }
+   
+   .archives li{
+     display: flex;
+     justify-content: space-between;
+     padding: 15px 0;
+     border-bottom: 1px solid #2b2b2b;
+     color: #bdbdbd;
+     font-size: 15px;
+   }
+   
+   .archives span{
+     color: white;
+   }
+   
+   /* Contact */
+   
+   .contact-item{
+     display: flex;
+     align-items: flex-start;
+     gap: 15px;
+     margin-bottom: 25px;
+     color: #bdbdbd;
+   }
+   
+   .contact-item i{
+     color: white;
+     margin-top: 3px;
+   }
+   
+   /* Bottom */
+   
+   .footer-bottom{
+     margin-top: 60px;
+     color: #999;
+     font-size: 14px;
+   }
